@@ -7,3 +7,12 @@ packages:
   gitUrl: https://github.com/fabien-sanglier-ibm
   gitUsername: fabien-sanglier-ibm
   gitBranch: main
+services:
+- serviceName: project.iwhitests4.integrations:Test1
+  packages:
+  - name: IWHITests4Project
+    version: "1.0"
+- serviceName: pub.flow:debugLog
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1223
